@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI landing page</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#" class="logo">
+          <i class="fa-solid fa-layer-group"></i> Training
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="#services" class="nav__link">Services</a></li>
+            <li><a href="#pricing" class="nav__link">Pricing</a></li>
+            <li><a href="#benefits" class="nav__link">Benefits</a></li>
+            <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+            <li>
+              <a href="#contact" class="btn btn--primary header__btn"
+                >Get Started</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <div class="mobile-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- section hero -->
+      <section class="section hero text-center">
+        <div class="container hero__content">
+          <div class="hero__badge-wrapper">
+            <span class="hero__badge">
+              <i class="fa-solid fa-robot"></i> AI-Powered Business
+              Transformation
+            </span>
+          </div>
+
+          <h1 class="hero__title">
+            Transform Your Business<br />
+            with <span>Intelligent AI</span>
+          </h1>
+
+          <p class="hero__desc">
+            From strategic AI consultation to complete automation
+            implementation. Unlock exponential growth with cutting-edge AI
+            solutions designed for everyday businesses ready to scale
+            intelligently.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#contact" class="btn btn--primary">
+              Book AI Consultation <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#" class="btn btn--outline">
+              <i class="fa-regular fa-comment-dots"></i> Try AI Chat
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat__item">
+              <h3><i class="fa-solid fa-arrow-trend-up"></i> 300%</h3>
+              <p>Average ROI Increase</p>
+            </div>
+            <div class="stat__item">
+              <h3><i class="fa-solid fa-bolt"></i> 40+</h3>
+              <p>Hours Saved Weekly</p>
+            </div>
+            <div class="stat__item">
+              <h3><i class="fa-solid fa-clock"></i> 24/7</h3>
+              <p>AI Operations</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section services -->
+      <section id="services" class="section services">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section__title">
+              AI Solutions for <span class="text-gradient">Every Business</span>
+            </h2>
+            <p class="section__subtitle">
+              Discover our comprehensive suite of AI-powered tools designed to
+              transform your business operations and accelerate growth.
+            </p>
+          </div>
+
+          <div class="services__grid">
+            <div class="service-card">
+              <div class="service-card__icon">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <h3 class="service-card__title">AI Automation</h3>
+              <p class="service-card__desc">
+                Streamline your workflows with intelligent automation that
+                handles repetitive tasks, freeing your team to focus on
+                strategic growth.
+              </p>
+              <ul class="service-card__list">
+                <li>Process Automation</li>
+                <li>Smart Workflows</li>
+                <li>Error Reduction</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon">
+                <i class="fa-regular fa-comments"></i>
+              </div>
+              <h3 class="service-card__title">AI Chatbots</h3>
+              <p class="service-card__desc">
+                Provide 24/7 customer support with intelligent chatbots that
+                understand context and deliver personalized responses.
+              </p>
+              <ul class="service-card__list">
+                <li>24/7 Support</li>
+                <li>Multi-language</li>
+                <li>Lead Qualification</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon">
+                <i class="fa-solid fa-chart-simple"></i>
+              </div>
+              <h3 class="service-card__title">Predictive Analytics</h3>
+              <p class="service-card__desc">
+                Make data-driven decisions with AI-powered analytics that
+                predict trends and identify growth opportunities.
+              </p>
+              <ul class="service-card__list">
+                <li>Sales Forecasting</li>
+                <li>Market Analysis</li>
+                <li>Risk Assessment</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon">
+                <i class="fa-solid fa-users-viewfinder"></i>
+              </div>
+              <h3 class="service-card__title">Customer Intelligence</h3>
+              <p class="service-card__desc">
+                Understand your customers better with AI that analyzes behavior
+                patterns and predicts preferences.
+              </p>
+              <ul class="service-card__list">
+                <li>Behavior Analysis</li>
+                <li>Personalization</li>
+                <li>Retention Insights</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <h3 class="service-card__title">Performance Optimization</h3>
+              <p class="service-card__desc">
+                Optimize your business performance with AI that continuously
+                monitors and improves your operations.
+              </p>
+              <ul class="service-card__list">
+                <li>Real-time Monitoring</li>
+                <li>A/B Testing</li>
+                <li>Resource Optimization</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <h3 class="service-card__title">AI Security</h3>
+              <p class="service-card__desc">
+                Protect your business with AI-powered security solutions that
+                detect and prevent threats in real-time.
+              </p>
+              <ul class="service-card__list">
+                <li>Threat Detection</li>
+                <li>Fraud Prevention</li>
+                <li>Data Protection</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section pricing -->
+      <section id="pricing" class="section pricing">
+        <div class="container">
+          <div class="text-center">
+            <span class="hero__badge" style="margin-bottom: 16px"
+              >AI-Powered Solutions</span
+            >
+            <h2 class="section__title">
+              Choose Your <span class="text-primary">AI Journey</span>
+            </h2>
+            <p class="section__subtitle">
+              Whether you need strategic guidance or full AI implementation, we
+              have the perfect solution to transform your business with
+              intelligent automation.
+            </p>
+          </div>
+
+          <div class="pricing__grid">
+            <div class="pricing-card">
+              <div class="pricing-card__badge badge--outline">
+                <i class="fa-regular fa-comment-dots"></i> Perfect Start
+              </div>
+
+              <div class="pricing-card__icon">
+                <i class="fa-regular fa-comment-dots"></i>
+              </div>
+
+              <h3>AI Strategy Consultation</h3>
+              <p class="pricing-card__desc">
+                Expert guidance to discover and plan your AI transformation
+                journey
+              </p>
+
+              <div class="pricing-card__price">
+                $1,000 <span class="period">one-time</span>
+              </div>
+              <div class="pricing-card__subtext">45-minute expert session</div>
+
+              <ul class="pricing-card__features">
+                <li>
+                  <i class="fa-solid fa-check"></i> 45-minute AI strategy
+                  session
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i> Business automation
+                  assessment
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i> Custom AI roadmap creation
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i> Technology stack
+                  recommendations
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i> Implementation priority
+                  guide
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i> Follow-up resources included
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i> No commitment required
+                </li>
+              </ul>
+
+              <a href="#contact" class="btn btn--primary btn--full">
+                Book Consultation <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <p class="pricing-card__footer-text">
+                Ideal for businesses exploring AI opportunities
+              </p>
+            </div>
+
+            <div class="pricing-card pricing-card--highlight">
+              <div class="pricing-card__badge badge--filled">
+                <i class="fa-solid fa-robot"></i> Full Solution
+              </div>
+
+              <div class="pricing-card__icon">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+
+              <h3>Complete AI Automation</h3>
+              <p class="pricing-card__desc">
+                Full-scale AI implementation to automate and scale your business
+                operations
+              </p>
+
+              <div class="pricing-card__price">
+                $15,000 <span class="period">starting</span>
+              </div>
+              <div class="pricing-card__subtext">
+                Custom pricing based on scope
+              </div>
+
+              <ul class="pricing-card__features">
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Custom AI chatbot development
+                </li>
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Advanced automation workflows
+                </li>
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Predictive analytics
+                  integration
+                </li>
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Customer intelligence system
+                </li>
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Multi-platform deployment
+                </li>
+                <li><i class="fa-solid fa-bolt"></i> 24/7 AI support system</li>
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Continuous learning
+                  optimization
+                </li>
+                <li>
+                  <i class="fa-solid fa-bolt"></i> Advanced reporting dashboard
+                </li>
+              </ul>
+
+              <a href="#contact" class="btn btn--primary btn--full">
+                Start Implementation <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <p class="pricing-card__footer-text">
+                Enterprise-grade AI solutions for scaling businesses
+              </p>
+            </div>
+          </div>
+
+          <div class="pricing-path">
+            <h3 class="pricing-path__title">Recommended Path to AI Success</h3>
+
+            <div class="path-steps">
+              <div class="step-item">
+                <div class="step-circle">1</div>
+                <h4>Strategy Session</h4>
+                <p>Start with our $1,000 consultation to map your AI roadmap</p>
+              </div>
+
+              <div class="step-item">
+                <div class="step-circle">2</div>
+                <h4>Custom Proposal</h4>
+                <p>Receive a tailored implementation plan and timeline</p>
+              </div>
+
+              <div class="step-item">
+                <div class="step-circle">3</div>
+                <h4>Full Implementation</h4>
+                <p>Deploy your complete AI automation solution</p>
+              </div>
+            </div>
+
+            <div class="path-actions">
+              <a href="#contact" class="btn btn--outline"
+                >Start with Consultation</a
+              >
+              <a href="#contact" class="link-text"
+                >Skip to Full Implementation</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section benefit -->
+      <section id="benefits" class="section benefits">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section__title">
+              Why Choose <span class="text-primary">AI Scale</span>
+            </h2>
+          </div>
+          <br /><br />
+          <div class="benefits__grid">
+            <div class="benefit-item">
+              <div class="benefit-item__icon">
+                <i class="fa-solid fa-rocket"></i>
+              </div>
+              <h3 class="benefit-item__title">Exponential Growth</h3>
+              <p class="benefit-item__desc">
+                Scale your business operations without proportionately
+                increasing costs.
+              </p>
+              <span class="benefit-item__metric">300% Average ROI</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-item__icon">
+                <i class="fa-solid fa-stopwatch"></i>
+              </div>
+              <h3 class="benefit-item__title">Time Savings</h3>
+              <p class="benefit-item__desc">
+                Automate repetitive tasks and free up your team to focus on
+                strategy.
+              </p>
+              <span class="benefit-item__metric">40+ Hours/Week Saved</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-item__icon">
+                <i class="fa-solid fa-coins"></i>
+              </div>
+              <h3 class="benefit-item__title">Cost Reduction</h3>
+              <p class="benefit-item__desc">
+                Reduce operational costs while improving efficiency and output
+                quality.
+              </p>
+              <span class="benefit-item__metric">60% Cost Reduction</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section testimonials -->
+      <section id="testimonials" class="section testimonials">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section__title">
+              What Our <span class="text-gradient">Clients</span> Say
+            </h2>
+            <p class="section__subtitle">
+              Don't just take our word for it. See how businesses like yours are
+              achieving remarkable results with our AI solutions.
+            </p>
+          </div>
+
+          <div class="testimonials__grid">
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">
+                "AI Scale transformed our customer service completely. We went
+                from handling 50 inquiries per day to 500, with better response
+                times and higher satisfaction rates."
+              </p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">
+                  <img src="./img/image2.jpg" alt="Sarah" />
+                </div>
+                <div class="author-info">
+                  <h4>Sarah Mitchell</h4>
+                  <p>CEO, TechStart Solutions</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">
+                "The automation tools saved us 40 hours per week. We redirected
+                that time into growth strategies and saw a 300% increase in
+                revenue within 6 months."
+              </p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">
+                  <img src="./img/image2 (1).jpg" alt="Michael" />
+                </div>
+                <div class="author-info">
+                  <h4>Michael Chen</h4>
+                  <p>Founder, E-commerce Plus</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">
+                "The predictive analytics helped us identify new market
+                opportunities we never would have discovered. Our conversion
+                rates improved by 85%."
+              </p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">
+                  <img src="./img/image2 (2).jpg" alt="Emily" />
+                </div>
+                <div class="author-info">
+                  <h4>Emily Rodriguez</h4>
+                  <p>Marketing Director, GrowthCo</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">
+                "Implementation was seamless and the ROI was immediate. The AI
+                solutions paid for themselves within the first month through
+                cost savings alone."
+              </p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">
+                  <img src="./img/image2 (3).jpg" alt="David" />
+                </div>
+                <div class="author-info">
+                  <h4>David Thompson</h4>
+                  <p>Operations Manager, LogiFlow</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">
+                "As a small business, I thought AI was out of reach. AI Scale
+                made it accessible and affordable. Now I compete with much
+                larger companies."
+              </p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">
+                  <img src="./img/image2 (4).jpg" alt="Lisa" />
+                </div>
+                <div class="author-info">
+                  <h4>Lisa Park</h4>
+                  <p>Small Business Owner</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-card__text">
+                "The security features give us peace of mind. We can focus on
+                innovation knowing our data and customers are protected by
+                cutting-edge AI."
+              </p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">
+                  <img src="./img/image2 (5).jpg" alt="James" />
+                </div>
+                <div class="author-info">
+                  <h4>James Wilson</h4>
+                  <p>CTO, InnovateLab</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section contact -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <div class="contact__container">
+            <div class="contact__info">
+              <h3>
+                Ready to Transform with <span class="text-primary">AI?</span>
+              </h3>
+              <p class="contact__desc">
+                Join hundreds of businesses already revolutionizing their
+                operations with intelligent AI. Start with our strategic
+                consultation or dive into full automation implementation.
+              </p>
+
+              <ul class="contact__benefits">
+                <li>Expert AI strategy consultation ($1,000)</li>
+                <li>Custom automation implementation roadmap</li>
+                <li>45-minute deep-dive business analysis</li>
+                <li>24/7 implementation support available</li>
+              </ul>
+
+              <div class="contact__details">
+                <div class="contact__item">
+                  <i class="fa-regular fa-envelope"></i>
+                  <span>hello@jadecobra.com</span>
+                </div>
+                <div class="contact__item">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>+1 (555) 123-4567</span>
+                </div>
+                <div class="contact__item">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>San Francisco, CA</span>
+                </div>
+              </div>
+
+              <div class="contact__offer">
+                <div class="offer-icon">
+                  <i class="fa-solid fa-bolt"></i>
+                </div>
+                <p>
+                  <span class="text-primary" style="font-weight: 700"
+                    >Limited Time:</span
+                  >
+                  Book consultation this month and receive priority
+                  implementation scheduling.
+                </p>
+              </div>
+            </div>
+
+            <div class="contact__form-wrapper">
+              <h3>Schedule Your AI Strategy Session</h3>
+              <br />
+              <form id="contactForm">
+                <div class="form-row">
+                  <div class="form-group">
+                    <input
+                      type="text"
+                      class="form-input"
+                      placeholder="Your Name"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <input
+                      type="email"
+                      class="form-input"
+                      placeholder="Email Address"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <input
+                    type="text"
+                    class="form-input"
+                    placeholder="Company Name"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <select class="form-input" required>
+                    <option value="" disabled selected>Business Size</option>
+                    <option value="small">Small (1-50 employees)</option>
+                    <option value="medium">Medium (51-200 employees)</option>
+                    <option value="large">Large (201-500 employees)</option>
+                    <option value="enterprise">
+                      Enterprise (500+ employees)
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <textarea
+                    class="form-textarea"
+                    rows="4"
+                    placeholder="Tell us about your business challenges and AI goals..."
+                  ></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  class="btn btn--primary"
+                  style="width: 100%"
+                >
+                  Book AI Consultation ($1,000)
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="form-disclaimer">
+                  By submitting this form, you agree to our privacy policy and
+                  terms of service.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- section footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__col brand-col">
+            <a href="#" class="footer__logo">Training</a>
+            <p class="footer__desc">
+              Empowering everyday business people to scale online with
+              intelligent AI solutions. Transform your operations, automate
+              processes, and achieve exponential growth with precision and
+              elegance.
+            </p>
+            <div class="footer__socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h4>Services</h4>
+            <ul class="footer__links">
+              <li><a href="#">AI Strategy Consultation</a></li>
+              <li><a href="#">AI Chatbots</a></li>
+              <li><a href="#">Business Automation</a></li>
+              <li><a href="#">Predictive Analytics</a></li>
+              <li><a href="#">Customer Intelligence</a></li>
+              <li><a href="#">Performance Optimization</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4>Company</h4>
+            <ul class="footer__links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Case Studies</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Partners</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <div class="newsletter-text">
+            <h4>Stay Updated</h4>
+            <p>
+              Get the latest AI insights and growth strategies delivered to your
+              inbox.
+            </p>
+          </div>
+          <form class="newsletter-form">
+            <div class="input-group">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" placeholder="Your email" required />
+            </div>
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="copyright">&copy; 2025 Training. All rights reserved.</p>
+          <div class="footer__legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-chat">
+      <i class="fa-regular fa-comment-dots"></i>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
